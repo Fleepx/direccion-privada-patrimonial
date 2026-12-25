@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es-CL" style="background: #152535">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <meta name="theme-color" content="#152535" />
+    <meta name="description" content="Administración, mantenimiento y coordinación de servicios residenciales, con un solo interlocutor." />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://images.unsplash.com" />
+    <style>
+      .splash { display: grid; place-content: center; justify-items: center; gap: 16px; min-height: 100vh; background: #152535; color: #fff; }
+      .splash-initials { font: 400 3rem/1 Georgia, serif; }
+      .splash-line { width: 64px; height: 1px; background: #d0b27a; animation: splash 1.4s ease-in-out infinite alternate; }
+      @keyframes splash { from { transform: scaleX(0.3); } }
+      @media (prefers-reduced-motion: reduce) { .splash-line { animation: none; } }
+    </style>
+    <title>Dirección Privada Patrimonial</title>
+  </head>
+  <body>
+    <div id="root"><div class="splash" role="status" aria-label="Cargando"><span class="splash-initials">DPP</span><span class="splash-line"></span></div></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
