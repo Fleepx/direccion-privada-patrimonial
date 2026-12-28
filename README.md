@@ -18,6 +18,7 @@ Esteban: esta es la primera versión navegable de tu sitio. Puedes abrirla en el
 - **Teléfono, correo, dirección, horario, RUT y razón social:** son datos de ejemplo.
 - **WhatsApp:** por ahora los mensajes me llegan a mí, para que pruebes el botón.
 - **Formulario:** revisa que los datos estén completos, pero todavía no envía nada.
+- **Carta de Nuestra empresa:** la firma, el cargo y la fotografía son de muestra.
 - **Fotografías:** son de referencia. No muestran propiedades de tus clientes.
 - **Términos y privacidad:** son borradores.
 
@@ -34,13 +35,14 @@ La maqueta pide a los buscadores no mostrarla en sus resultados, pero cualquiera
 
 ### 2. Servicios
 
-- [ ] Revisar las seis categorías y confirmar que no falte ni sobre ninguna.
-- [ ] ¿Qué comunas vas a atender?
+- [x] Categorías: quedan cinco, sin Asesoría.
+- [x] Comunas: membresías en Las Condes, Vitacura, Lo Barnechea, La Reina y Colina/Chicureo. Trabajos puntuales en cualquier comuna de Santiago.
 - [ ] ¿Quieres mencionar también departamentos y segundas residencias? Hoy el sitio no los nombra.
 
 ### 3. Textos
 
-- [ ] Inicio: confirmar el titular «Su propiedad, bajo una gestión integral.»
+- [x] Inicio: titular «Su propiedad, bajo una gestión de mantenimiento integral.»
+- [ ] Nuestra empresa: cargo, firma a mano escaneada y fotografía para la carta.
 - [ ] Nuestra empresa: acorté el lema a «Cuidamos propiedades. Protegemos patrimonio.» ¿Te parece bien?
 - [ ] Nuestra empresa: la frase del valor Confianza repite el título de la página. ¿Quieres proponer otra?
 

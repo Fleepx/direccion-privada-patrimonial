@@ -1,7 +1,7 @@
 import { heroPhotos } from './content.js'
 import { photos, photoSources } from './photos.js'
 
-export const homeHeroSizes = '(min-width: 1000px) max(100vw, 178vh), max(100vw, 115vh)'
+export const homeHeroSizes = '(min-width: 1000px) max(100vw, 178vh), max(100vw, 195vh)'
 export const pageHeroSizes = '(min-width: 768px) 100vw, 190vw'
 
 const firstVisitLimit = 3000

@@ -8,7 +8,7 @@ export default function Services() {
     <>
       <PageHero
         title="Gestión integral, con un solo interlocutor"
-        text="Desde el mantenimiento preventivo hasta la ejecución de proyectos y reparaciones, con responsabilidad, organización y atención al detalle."
+        text="Evaluamos y cotizamos cada trabajo, coordinamos a los especialistas y supervisamos la ejecución."
         photo={photos.services}
         focus="50% 40%"
       />

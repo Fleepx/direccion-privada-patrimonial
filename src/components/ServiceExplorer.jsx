@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
-import { ArrowRight, Hammer, HardHat, Key, Lightning, Ruler, Tree } from '@phosphor-icons/react'
+import { ArrowRight, Hammer, HardHat, Key, Lightning, Tree } from '@phosphor-icons/react'
 import HouseDrawing from './HouseDrawing.jsx'
 import { services } from '../content.js'
 
@@ -10,7 +10,6 @@ const markers = {
   exterior: { Icon: Tree, x: 74, y: 268 },
   care: { Icon: Key, x: 461, y: 373 },
   projects: { Icon: HardHat, x: 566, y: 300 },
-  advice: { Icon: Ruler, x: 315, y: 96 },
 }
 
 const photoUrl = ({ photo, crop = 'entropy' }, width) => `https://images.unsplash.com/${photo}?auto=format&fit=crop&crop=${crop}&w=${width}&h=${Math.round(width * 0.64)}&q=75`

@@ -30,7 +30,7 @@ export default function Contact() {
   const requested = params.get('motivo')
   const service = services.find((item) => item.id === params.get('servicio'))
   const [values, setValues] = useState({
-    reason: contactReasons.some((item) => item.id === requested) ? requested : 'asesoria',
+    reason: contactReasons.some((item) => item.id === requested) ? requested : '',
     name: '',
     phone: '',
     email: '',
@@ -83,7 +83,7 @@ export default function Contact() {
           ) : (
             <form className="contact-form" onSubmit={submit} noValidate>
               <fieldset>
-                <legend>¿En qué le ayudamos?</legend>
+                <legend>¿Qué necesitas?</legend>
                 <div className="reasons">
                   {contactReasons.map((item) => (
                     <label key={item.id} className="reason">

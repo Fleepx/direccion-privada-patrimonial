@@ -51,11 +51,6 @@ export default function HouseDrawing({ active }) {
         <path className="glow" d="M500 300H626V312H610V420H500Z" />
         <path strokeDasharray="7 6" d="M500 300H626M500 312H626M610 312V420M524 300V288M548 300V288M572 300V288M596 300V288" />
       </g>
-
-      <g className={zone('advice')}>
-        <path d="M155 96H475M155 88V104M475 88V104M155 112V158M475 112V158" />
-        <path d="M652 168V420M644 168H660M644 420H660M488 168H636" />
-      </g>
     </svg>
   )
 }

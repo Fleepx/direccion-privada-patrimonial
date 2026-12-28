@@ -6,9 +6,9 @@ export const photos = {
   about: 'photo-1762811054947-605b20298615',
   contact: 'photo-1748063578185-3d68121b11ff',
   facade: 'photo-1757359056339-22968344cce6',
-  doorway: 'photo-1790465221331-c1fa6f9c64fb',
   key: 'photo-1750614335370-fa6e54d970db',
-  interior: 'photo-1666585607888-3f6fe0b323d8',
+  hall: 'photo-1690367047881-ac55886a3244',
+  founder: 'photo-1733348137468-90b917d2ebf1',
   legal: 'photo-1758703317915-10e085f42bc1',
   notFound: 'photo-1706164971309-fb4785fe6ceb',
 }

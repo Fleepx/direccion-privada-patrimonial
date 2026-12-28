@@ -32,13 +32,13 @@ export default function HeroSlides() {
     <div className="hero-slides" aria-hidden="true">
       {slides
         .filter(({ id }) => id === active || ready.includes(id) || ([next, following].includes(id) && ready.length > 0 && !still))
-        .map(({ id, photo, focus, brightness }) => (
+        .map(({ id, photo, focus, focusNarrow }) => (
           <div key={id} className={`hero-slide${id === active && ready.includes(id) ? ' is-active' : ''}${id === active || id === previous ? ' is-moving' : ''}`}>
             <img
               sizes={homeHeroSizes}
               {...photoSources(photo)}
               decoding={id === heroPhotos[0].id ? 'sync' : 'async'}
-              style={{ objectPosition: focus, opacity: brightness }}
+              style={{ '--focus': focus, '--focus-narrow': focusNarrow }}
               alt=""
               onLoad={() => markReady(id)}
               onError={() => discard(id)}

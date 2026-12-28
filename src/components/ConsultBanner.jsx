@@ -3,7 +3,7 @@ import { ArrowRight, ChatsCircle } from '@phosphor-icons/react'
 import Reveal from './Reveal.jsx'
 import andes from '../assets/andes.webp'
 
-export default function ConsultBanner({ title, text, label, reason = 'asesoria' }) {
+export default function ConsultBanner({ title, text, label, reason }) {
   return (
     <section className="consult">
       <img className="consult-image" src={andes} alt="" loading="lazy" />
@@ -12,7 +12,7 @@ export default function ConsultBanner({ title, text, label, reason = 'asesoria' 
         <div className="consult-text">
           <h2>{title}</h2>
           <p>{text}</p>
-          <Link to={`/contacto?motivo=${reason}`} viewTransition className="button button-outline">
+          <Link to={reason ? `/contacto?motivo=${reason}` : '/contacto'} viewTransition className="button button-outline">
             {label}<ArrowRight size={20} aria-hidden="true" />
           </Link>
         </div>
