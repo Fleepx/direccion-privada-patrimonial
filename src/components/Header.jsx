@@ -1,6 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useNavigation } from 'react-router-dom'
 import Brand from './Brand.jsx'
+import LogoSwitch from './LogoSwitch.jsx'
 import WhatsAppLink from './WhatsAppLink.jsx'
 import { navigation as sections } from '../content.js'
 
@@ -26,9 +27,12 @@ export default function Header() {
   return (
     <header className="header">
       <div className="wrap header-row">
-        <Link to="/" viewTransition className="brand-link" onClick={close} aria-label="Dirección Privada Patrimonial, ir al inicio">
-          <Brand />
-        </Link>
+        <div className="brand-slot">
+          <LogoSwitch />
+          <Link to="/" viewTransition className="brand-link" onClick={close} aria-label="Dirección Privada Patrimonial, ir al inicio">
+            <Brand />
+          </Link>
+        </div>
         <button
           type="button"
           className="menu-button"

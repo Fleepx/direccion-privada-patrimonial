@@ -48,7 +48,7 @@ La maqueta pide a los buscadores no mostrarla en sus resultados, pero cualquiera
 
 ### 4. Marca e imágenes
 
-- [ ] Logo: partí del techo que me enviaste y lo redibujé. ¿Lo apruebas?
+- [ ] Logo: hay dos versiones para comparar, las dos con el techo que me enviaste. Cámbialas con el botón A/B que está a la izquierda del logo, en el menú. La A lleva el nombre completo y la B dice «DP Patrimonial». ¿Con cuál te quedas? El botón es solo para revisar y después se quita.
 - [ ] ¿Tienes fotos propias, o seguimos con fotos de banco de imágenes?
 - [ ] ¿Vas a usar redes sociales?
 

@@ -18,10 +18,22 @@
     <meta property="og:image:alt" content="Casa iluminada al anochecer con el logotipo de Dirección Privada Patrimonial" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      try {
+        if (localStorage.getItem('logo') === 'b') {
+          document.documentElement.dataset.logo = 'b'
+          const icon = document.querySelector('link[rel="icon"]')
+          icon.href = icon.href.replace('favicon.svg', 'favicon-b.svg')
+        }
+      } catch {}
+    </script>
     <link rel="preconnect" href="https://images.unsplash.com" />
     <style>
       .splash { display: grid; place-content: center; justify-items: center; gap: 16px; min-height: 100vh; background: #152535; color: #fff; }
       .splash-mark { width: 120px; fill: #d0b27a; }
+      .splash-b { display: none; width: 144px; }
+      [data-logo='b'] .splash-a { display: none; }
+      [data-logo='b'] .splash-b { display: block; }
       .splash-line { width: 64px; height: 1px; background: #d0b27a; animation: splash 1.4s ease-in-out infinite alternate; }
       @keyframes splash { from { transform: scaleX(0.3); } }
       @media (prefers-reduced-motion: reduce) { .splash-line { animation: none; } }
@@ -29,7 +41,7 @@
     <title>Dirección Privada Patrimonial</title>
   </head>
   <body>
-    <div id="root"><div class="splash" role="status" aria-label="Cargando"><svg class="splash-mark" viewBox="0 0 120 38" aria-hidden="true"><path d="M60 1L89 17.2V6.5H99.5V23.1L120 34.6V37L60 11L0 37V34.6Z"/></svg><span class="splash-line"></span></div></div>
+    <div id="root"><div class="splash" role="status" aria-label="Cargando"><svg class="splash-mark splash-a" viewBox="0 0 120 38" aria-hidden="true"><path d="M60 1L89 17.2V6.5H99.5V23.1L120 34.6V37L60 11L0 37V34.6Z"/></svg><svg class="splash-mark splash-b" viewBox="0 0 501.4 172.4" aria-hidden="true"><path fill="#e9d5a8" d="M323.5 59.2V18H347.5V75.1ZM0 165.4L250.7 0V32L0 172.4Z"/><path fill="#b8965a" d="M250.7 0L501.4 165.4V172.4L250.7 32Z"/></svg><span class="splash-line"></span></div></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

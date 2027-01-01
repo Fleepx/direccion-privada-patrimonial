@@ -61,7 +61,7 @@ export const sharedFeatures = [
   { id: 'inspection', name: 'Inspección técnica mensual', text: 'Una visita al mes para verificar que toda la infraestructura funcione correctamente.' },
   { id: 'repairs', name: 'Reparaciones menores', text: 'Resolvemos las que se detecten en cada inspección. Incluye la mano de obra, no los materiales.', note: 'Trabajos de menos de una hora: cambio de enchufes, interruptores y focos, limpieza de sifones y desagües, ajuste de bisagras, entre otros.' },
   { id: 'coordination', name: 'Coordinación y gestión de trabajos', text: 'Gestionamos de inicio a fin los trabajos del plan de mantenimiento y los que usted solicite.' },
-  { id: 'emergencies', name: 'Atención de emergencias', text: 'Somos la primera visita, con un tiempo máximo de respuesta de 2 horas. Evaluamos la situación y coordinamos los trabajos.' },
+  { id: 'emergencies', name: 'Atención de emergencias', text: 'Somos la primera visita, con un tiempo máximo de respuesta de 2 horas. Evaluamos la situación y coordinamos los trabajos.' },
 ]
 
 export const values = [

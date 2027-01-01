@@ -1,12 +1,11 @@
 import { Link } from 'react-router-dom'
-import { CalendarCheck, ClipboardText, HouseLine, Siren, UsersThree, Wrench } from '@phosphor-icons/react'
 import PageHero from '../components/PageHero.jsx'
 import Reveal from '../components/Reveal.jsx'
 import { membershipAreas, planNotes, plans, sharedFeatures } from '../content.js'
 import { photos, photoSources } from '../photos.js'
 
 const planButtons = { ejecutiva: 'button-navy', patrimonial: 'button-gold' }
-const sharedIcons = { report: ClipboardText, plan: CalendarCheck, inspection: HouseLine, repairs: Wrench, coordination: UsersThree, emergencies: Siren }
+const sharedButtons = { ejecutiva: 'button-outline', patrimonial: 'button-gold' }
 
 export default function Memberships() {
   return (
@@ -53,20 +52,21 @@ export default function Memberships() {
         <Reveal className="wrap shared-grid">
           <h2 id="shared-title" className="section-title"><span>Ambas membresías incluyen</span></h2>
           <ul>
-            {sharedFeatures.map((feature) => {
-              const Icon = sharedIcons[feature.id]
-              return (
-                <li key={feature.id}>
-                  <Icon size={40} weight="light" aria-hidden="true" />
-                  <div>
-                    <h3>{feature.name}</h3>
-                    <p>{feature.text}</p>
-                    {feature.note && <p className="shared-note">{feature.note}</p>}
-                  </div>
-                </li>
-              )
-            })}
+            {sharedFeatures.map((feature) => (
+              <li key={feature.id}>
+                <h3>{feature.name}</h3>
+                <p>{feature.text}</p>
+                {feature.note && <p>{feature.note}</p>}
+              </li>
+            ))}
           </ul>
+          <div className="shared-actions">
+            {plans.map((plan) => (
+              <Link key={plan.id} to={`/contacto?motivo=${plan.id}`} viewTransition className={`button ${sharedButtons[plan.id]}`}>
+                Solicitar {plan.name.replace('Membresía ', '')}
+              </Link>
+            ))}
+          </div>
         </Reveal>
       </section>
 
