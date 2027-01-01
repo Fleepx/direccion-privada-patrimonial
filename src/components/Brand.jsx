@@ -1,14 +1,16 @@
-import { HouseMark, RoofMark } from './BrandMark.jsx'
+import { BlockMark, HouseMark, RoofMark } from './BrandMark.jsx'
 import { useLogo } from '../logoVariant.js'
 
 export default function Brand() {
-  if (useLogo() === 'b') return <HouseMark />
+  const logo = useLogo()
+  if (logo === 'b') return <HouseMark />
+  if (logo === 'c') return <BlockMark />
   return (
     <span className="brand">
       <RoofMark />
       <span className="brand-name">
         <span>Dirección Privada</span>{' '}
-        <span>Patrimonial</span>
+        <span className="brand-accent">Patrimonial</span>
       </span>
     </span>
   )

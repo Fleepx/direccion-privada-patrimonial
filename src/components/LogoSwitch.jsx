@@ -1,11 +1,22 @@
-import { toggleLogo, useLogo } from '../logoVariant.js'
+import { logos, setLogo, useLogo } from '../logoVariant.js'
 
 export default function LogoSwitch() {
-  const logo = useLogo()
+  const current = useLogo()
   return (
-    <button type="button" role="switch" className="logo-switch" aria-checked={logo === 'b'} aria-label="Ver logo B" onClick={toggleLogo}>
-      <span aria-hidden="true">A</span>
-      <span aria-hidden="true">B</span>
-    </button>
+    <div className="logo-switch" role="radiogroup" aria-label="Logo" data-current={current}>
+      {logos.map((logo) => (
+        <label key={logo}>
+          <input
+            type="radio"
+            name="logo"
+            value={logo}
+            checked={logo === current}
+            onChange={() => setLogo(logo)}
+            aria-label={`Logo ${logo.toUpperCase()}`}
+          />
+          <span aria-hidden="true">{logo.toUpperCase()}</span>
+        </label>
+      ))}
+    </div>
   )
 }
