@@ -9,6 +9,7 @@ export const photos = {
   key: 'photo-1750614335370-fa6e54d970db',
   hall: 'photo-1690367047881-ac55886a3244',
   founder: 'photo-1733348137468-90b917d2ebf1',
+  handyman: 'photo-1646640381839-02748ae8ddf0',
   legal: 'photo-1758703317915-10e085f42bc1',
   notFound: 'photo-1706164971309-fb4785fe6ceb',
 }

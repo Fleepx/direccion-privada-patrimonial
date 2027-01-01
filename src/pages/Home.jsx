@@ -55,7 +55,7 @@ export default function Home() {
         </ul>
       </Reveal>
 
-      <ConsultBanner title="¿Tienes alguna consulta?" text="Estamos disponibles para asesorar y encontrar el plan que mejor se adapte a sus necesidades." label="Contáctenos" />
+      <ConsultBanner title="¿Tienes alguna consulta?" text="Estamos disponibles para asesorar y encontrar la membresía que mejor se adapte a sus necesidades." label="Contáctenos" />
     </>
   )
 }

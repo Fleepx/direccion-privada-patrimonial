@@ -13,7 +13,8 @@ export default function Services() {
         focus="50% 40%"
       />
 
-      <section className="wrap section" aria-label="Categorías de servicios">
+      <section className="wrap section services" aria-labelledby="services-title">
+        <h2 id="services-title" className="section-title"><span>Trabajos disponibles en todo Santiago</span></h2>
         <ServiceExplorer />
       </section>
 

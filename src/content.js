@@ -13,7 +13,7 @@ export const company = {
 export const founder = {
   signature: 'Esteban Aguirre',
   name: 'Esteban Aguirre',
-  role: 'Gerente general',
+  role: 'Gerente general y fundador',
 }
 
 export const membershipAreas = ['Las Condes', 'Vitacura', 'Lo Barnechea', 'La Reina', 'Colina/Chicureo']
@@ -33,8 +33,8 @@ export const navigation = [
 export const heroPhotos = [
   { id: 'residence', photo: 'photo-1728721529009-bfaab6fcc8e6', focus: '50% 58%', focusNarrow: '62% 50%' },
   { id: 'stone', photo: 'photo-1757359056339-22968344cce6', focus: '50% 45%', focusNarrow: '58% 50%' },
-  { id: 'pool', photo: 'photo-1707189856923-46dd41ea2bdc', focus: '50% 50%', focusNarrow: '62% 50%' },
-  { id: 'lawn', photo: 'photo-1706164971302-e30c0640cc3b', focus: '60% 55%', focusNarrow: '84% 50%' },
+  { id: 'terrace', photo: 'photo-1728722104881-773da8f4b7ea', focus: '50% 45%', focusNarrow: '72% 50%' },
+  { id: 'corner', photo: 'photo-1728721934633-b4195a825581', focus: '50% 50%', focusNarrow: '68% 50%' },
 ]
 
 export const services = [
@@ -46,17 +46,22 @@ export const services = [
 ]
 
 export const plans = [
-  { id: 'residencial', name: 'Residencial', summary: 'Cuidado y mantenimiento de su propiedad.', price: 12, size: 'Hasta 200 m² construidos', priority: 'Estándar', supervision: false, suppliers: false },
-  { id: 'ejecutivo', name: 'Ejecutivo', summary: 'Administración y gestión integral.', price: 15, badge: 'Plan destacado', size: 'Hasta 200 m² construidos', priority: 'Preferencial', supervision: true, suppliers: true },
-  { id: 'patrimonial', name: 'Patrimonial', summary: 'Administración patrimonial exclusiva.', price: 18, size: 'Desde 200 m² construidos', priority: 'Exclusiva', supervision: true, suppliers: true },
+  { id: 'ejecutiva', name: 'Membresía Ejecutiva', summary: 'Administración y gestión integral.', price: 15, size: 'Hasta 200 m² útiles construidos', supervision: '2 horas mensuales', priority: 'Preferencial' },
+  { id: 'patrimonial', name: 'Membresía Patrimonial', summary: 'Administración patrimonial exclusiva.', price: 18, size: 'De 201 a 300 m² útiles construidos', sizeNote: 'Desde 301 m², requiere evaluación', supervision: '4 horas mensuales', priority: 'Exclusiva' },
+]
+
+export const planNotes = [
+  { name: 'Supervisión de trabajos', text: 'Los trabajos del plan de mantenimiento siempre se supervisan. En los demás, usted decide cuáles supervisar con sus horas del mes, que no son acumulables. Hora adicional: $60.000 + IVA.' },
+  { name: 'Prioridad de atención', text: 'De lunes a viernes, de 9:00 a 18:00.' },
 ]
 
 export const sharedFeatures = [
-  'Informe de estado y necesidades detectadas',
-  'Plan anual de mantenimiento preventivo',
-  'Inspección técnica mensual',
-  'Gestión de trabajos',
-  'Atención de emergencias',
+  { id: 'report', name: 'Informe de estado y necesidades detectadas', text: 'Al inicio, realizamos un levantamiento de toda la infraestructura operativa de la propiedad.' },
+  { id: 'plan', name: 'Plan anual de mantenimiento preventivo', text: 'Definimos el plan de su propiedad y gestionamos su ejecución, previa aprobación suya.' },
+  { id: 'inspection', name: 'Inspección técnica mensual', text: 'Una visita al mes para verificar que toda la infraestructura funcione correctamente.' },
+  { id: 'repairs', name: 'Reparaciones menores', text: 'Resolvemos las que se detecten en cada inspección. Incluye la mano de obra, no los materiales.', note: 'Trabajos de menos de una hora: cambio de enchufes, interruptores y focos, limpieza de sifones y desagües, ajuste de bisagras, entre otros.' },
+  { id: 'coordination', name: 'Coordinación y gestión de trabajos', text: 'Gestionamos de inicio a fin los trabajos del plan de mantenimiento y los que usted solicite.' },
+  { id: 'emergencies', name: 'Atención de emergencias', text: 'Somos la primera visita, con un tiempo máximo de respuesta de 2 horas. Evaluamos la situación y coordinamos los trabajos.' },
 ]
 
 export const values = [
@@ -67,9 +72,13 @@ export const values = [
   { name: 'Compromiso', text: 'Entendemos que cada propiedad requiere atención y cuidado particular.' },
 ]
 
-export const contactReasons = [
-  { id: 'trabajo', label: 'Un trabajo puntual' },
-  { id: 'residencial', label: 'Plan Residencial' },
-  { id: 'ejecutivo', label: 'Plan Ejecutivo' },
-  { id: 'patrimonial', label: 'Plan Patrimonial' },
+export const clientTypes = [
+  { id: 'owner', label: 'Propietario' },
+  { id: 'company', label: 'Empresa' },
 ]
+
+export const contactTopics = {
+  ejecutiva: { topic: 'la Membresía Ejecutiva', message: 'Quisiera solicitar la Membresía Ejecutiva.' },
+  patrimonial: { topic: 'la Membresía Patrimonial', message: 'Quisiera solicitar la Membresía Patrimonial.' },
+  trabajo: { topic: 'un trabajo puntual', message: 'Quisiera cotizar un trabajo puntual.' },
+}

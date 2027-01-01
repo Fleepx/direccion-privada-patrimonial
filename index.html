@@ -21,7 +21,7 @@
     <link rel="preconnect" href="https://images.unsplash.com" />
     <style>
       .splash { display: grid; place-content: center; justify-items: center; gap: 16px; min-height: 100vh; background: #152535; color: #fff; }
-      .splash-initials { font: 400 3rem/1 Georgia, serif; }
+      .splash-mark { width: 120px; fill: #d0b27a; }
       .splash-line { width: 64px; height: 1px; background: #d0b27a; animation: splash 1.4s ease-in-out infinite alternate; }
       @keyframes splash { from { transform: scaleX(0.3); } }
       @media (prefers-reduced-motion: reduce) { .splash-line { animation: none; } }
@@ -29,7 +29,7 @@
     <title>Dirección Privada Patrimonial</title>
   </head>
   <body>
-    <div id="root"><div class="splash" role="status" aria-label="Cargando"><span class="splash-initials">DPP</span><span class="splash-line"></span></div></div>
+    <div id="root"><div class="splash" role="status" aria-label="Cargando"><svg class="splash-mark" viewBox="0 0 120 38" aria-hidden="true"><path d="M60 1L89 17.2V6.5H99.5V23.1L120 34.6V37L60 11L0 37V34.6Z"/></svg><span class="splash-line"></span></div></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
 </html>

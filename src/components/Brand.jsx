@@ -1,9 +1,11 @@
+import BrandMark from './BrandMark.jsx'
+
 export default function Brand() {
   return (
     <span className="brand">
-      <span className="brand-initials">DPP</span>
+      <BrandMark className="brand-mark" />
       <span className="brand-name">
-        <span>Dirección Privada</span>
+        <span>Dirección Privada</span>{' '}
         <span>Patrimonial</span>
       </span>
     </span>

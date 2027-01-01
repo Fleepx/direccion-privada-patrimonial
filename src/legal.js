@@ -15,7 +15,7 @@ export const terms = {
 export const privacy = {
   title: 'Política de privacidad',
   sections: [
-    { title: 'Datos que solicitamos', text: 'En el formulario de contacto pedimos su nombre y teléfono. El correo y el mensaje son opcionales.' },
+    { title: 'Datos que solicitamos', text: 'En el formulario de contacto pedimos su nombre, teléfono, correo y mensaje. Si consulta por una empresa, también pedimos el nombre de la empresa.' },
     { title: 'Para qué los usamos', text: 'Usamos sus datos solo para responder su solicitud y preparar una propuesta. No los vendemos.' },
     { title: 'Quién puede verlos', text: 'Acceden a ellos nuestro equipo y, si usted aprueba un trabajo, los especialistas que deban realizarlo.' },
     { title: 'Cuánto tiempo los guardamos', text: 'Los conservamos mientras sean necesarios para atenderle o cumplir obligaciones legales.' },
