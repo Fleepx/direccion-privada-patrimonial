@@ -10,7 +10,8 @@ export default function Footer() {
     <footer className={`footer footer-${logo}`}>
       <div className="wrap footer-main">
         <div className="footer-brand">
-          <Brand />
+          <Brand sizes="(min-width: 640px) 280px, 264px" />
+          <p className="footer-tagline">{'Administración y\u00a0cuidado de\u00a0propiedades'}</p>
         </div>
         <address>
           <h2>Atención</h2>
@@ -25,10 +26,7 @@ export default function Footer() {
         </address>
       </div>
       <div className="wrap footer-legal">
-        <div className="footer-sign">
-          <p className="footer-tagline">{'Administración y\u00a0cuidado de\u00a0propiedades'}</p>
-          <p>© {new Date().getFullYear()} {company.legalName}</p>
-        </div>
+        <p>© {new Date().getFullYear()} {company.legalName}</p>
         <ul>
           <li><Link to="/terminos" viewTransition>Términos y condiciones</Link></li>
           <li><Link to="/privacidad" viewTransition>Política de privacidad</Link></li>
