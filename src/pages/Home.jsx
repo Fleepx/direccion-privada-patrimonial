@@ -7,7 +7,7 @@ import { photos, photoSources } from '../photos.js'
 
 const paths = [
   { to: '/membresias', photo: photos.memberships, title: 'Delegar el cuidado de mi hogar', label: 'Ver membresías' },
-  { to: '/servicios', photo: photos.services, title: 'Resolver un trabajo puntual', label: 'Ver servicios' },
+  { to: '/servicios', photo: photos.services, title: 'Encargar lo que mi casa necesite', label: 'Ver servicios' },
   { to: '/nuestra-empresa', photo: photos.about, title: '¿Quiénes somos?', label: 'Conocer la empresa' },
 ]
 
@@ -31,7 +31,7 @@ export default function Home() {
             Contáctenos<ArrowRight size={20} aria-hidden="true" />
           </Link>
         </div>
-        <button type="button" className="hero-next" aria-label="Ver más" onClick={showNext}><ArrowDown size={24} aria-hidden="true" /></button>
+        <button type="button" className="hero-next" aria-label="Ver nuestros servicios" onClick={showNext}><ArrowDown size={24} aria-hidden="true" /></button>
       </section>
 
       <Reveal as="section" id="necesidades" className="wrap section" aria-labelledby="paths-title">
@@ -55,7 +55,7 @@ export default function Home() {
         </ul>
       </Reveal>
 
-      <ConsultBanner title="¿Tienes alguna consulta?" text="Estamos disponibles para asesorar y encontrar la membresía que mejor se adapte a sus necesidades." label="Contáctenos" />
+      <ConsultBanner title="¿Tienes alguna consulta?" text="Le ayudamos a elegir una membresía o a encargar un trabajo." label="Contáctenos" />
     </>
   )
 }

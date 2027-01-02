@@ -1,5 +1,6 @@
 :root {
   --navy: #152535;
+  --navy-soft: #1e3449;
   --navy-hover: #2c4860;
   --navy-line: #3d5468;
   --slate: #465868;
@@ -57,7 +58,7 @@ h2 { font-size: 1.875rem; line-height: 2.25rem; }
 p, dd { text-wrap: pretty; }
 main:focus, .contact-done:focus { outline: none; }
 :focus-visible { outline: 3px solid var(--navy); outline-offset: 4px; border-radius: 2px; }
-.header :focus-visible, .hero :focus-visible, .page-hero :focus-visible, .footer :focus-visible, .plan-patrimonial :focus-visible, .contact-info :focus-visible { outline-color: var(--gold); }
+.shared :focus-visible, .header :focus-visible, .hero :focus-visible, .page-hero :focus-visible, .footer :focus-visible, .plan-patrimonial :focus-visible, .contact-info :focus-visible { outline-color: var(--gold); }
 
 .wrap { width: 100%; max-width: calc(1216px + var(--gutter) * 2); margin-inline: auto; padding-inline: var(--gutter); }
 .grid { display: grid; gap: var(--head-gap) var(--gap); }
@@ -219,7 +220,7 @@ main:focus, .contact-done:focus { outline: none; }
 .glow { fill: #f2c27c; stroke: none; opacity: 0; transition: opacity var(--slow) var(--ease); }
 .glow-water { fill: #8fc4e2; }
 .is-active > .glow { opacity: 0.5; }
-.marker { position: absolute; display: grid; place-items: center; width: 44px; height: 44px; margin: -22px 0 0 -22px; padding: 0; border: 1px solid var(--sky); border-radius: 50%; background: var(--navy); color: var(--white); cursor: pointer; transition: background-color var(--fast) var(--ease), color var(--fast) var(--ease), border-color var(--fast) var(--ease), transform var(--fast) var(--ease); }
+.marker { position: absolute; display: grid; place-items: center; width: 48px; height: 48px; margin: -24px 0 0 -24px; padding: 0; border: 1px solid var(--sky); border-radius: 50%; background: var(--navy); color: var(--white); cursor: pointer; transition: background-color var(--fast) var(--ease), color var(--fast) var(--ease), border-color var(--fast) var(--ease), transform var(--fast) var(--ease); }
 .marker[aria-pressed='true'] { border-color: var(--gold); background: var(--gold); color: var(--navy); }
 .marker:active { transform: scale(0.94); }
 .marker:focus-visible { outline-color: var(--gold); border-radius: 50%; }
@@ -260,10 +261,13 @@ main:focus, .contact-done:focus { outline: none; }
 
 .shared { background: var(--navy); color: var(--white); }
 .shared-grid { padding-block: var(--section); }
-.shared ul { display: grid; gap: 40px; margin-top: 40px; }
+.shared-groups ul { display: grid; gap: 40px; padding-block: 40px; }
+.shared-groups ul:nth-child(2) { background: var(--navy-soft); box-shadow: 0 0 0 100vmax var(--navy-soft); clip-path: inset(0 -100vmax); }
+.shared-groups ul:last-child { padding-bottom: 0; }
 .shared h3 { margin: 0 0 8px; font: 400 1.5rem/2rem var(--serif); text-wrap: balance; }
 .shared p { max-width: 34rem; color: var(--sky); text-wrap: pretty; }
-.shared p + p { margin-top: 8px; }
+.shared strong { color: var(--white); font-weight: 600; }
+.shared .shared-note { margin-top: 12px; }
 .shared-actions { display: grid; gap: 16px; margin-top: 48px; }
 .on-demand { position: relative; isolation: isolate; overflow: hidden; margin-top: -1px; background: var(--navy); color: var(--white); }
 .on-demand-image { position: absolute; inset: 0 0 auto; z-index: -2; width: 100%; height: 400px; object-fit: cover; object-position: 74% 50%; }
@@ -321,7 +325,7 @@ main:focus, .contact-done:focus { outline: none; }
 .contact-info a:not(.button) { display: inline-flex; align-items: center; min-height: 48px; text-decoration-color: transparent; text-underline-offset: 6px; transition: text-decoration-color var(--fast) var(--ease); }
 .contact-form { display: grid; gap: 32px; align-content: start; justify-items: start; padding: 32px var(--card); }
 .contact-form > :not(.button) { width: 100%; }
-.contact-done { gap: 16px; animation: appear var(--base) var(--ease); }
+.contact-done { scroll-margin-top: calc(var(--header) + 24px); gap: 16px; animation: appear var(--base) var(--ease); }
 .contact-done .button { margin-top: 16px; }
 fieldset { min-width: 0; border: 0; }
 legend { padding: 0; font: 400 1.5rem/2rem var(--serif); }
@@ -426,6 +430,7 @@ legend { padding: 0; font: 400 1.5rem/2rem var(--serif); }
   .value-main { grid-column: 1 / -1; }
   .value-main img { object-position: 50% 33%; }
   .shared h3 { font-size: 1.625rem; }
+  .shared-groups ul { padding-block: 56px; }
   .shared-actions { grid-template-columns: repeat(2, minmax(0, 264px)); justify-content: center; }
   .paths li:first-child { grid-column: 1 / -1; }
   .paths li:first-child .path { min-height: 400px; }
@@ -509,10 +514,11 @@ legend { padding: 0; font: 400 1.5rem/2rem var(--serif); }
   .plan-size { font-size: 1.5rem; line-height: 2rem; }
   .plan dl { grid-template-columns: 1fr 1fr; }
   .plan dl::before { grid-column: 1 / -1; }
-  .shared ul { margin-top: 64px; padding-inline: var(--card); }
+  .shared-groups ul { gap: 48px; padding: 64px var(--card); }
   .shared li { display: grid; grid-template-columns: 5fr 7fr; column-gap: var(--gap); align-items: baseline; }
   .shared h3 { margin: 0; font-size: 1.875rem; line-height: 2.5rem; }
   .shared p { grid-column: 2; max-width: none; font-size: 1.25rem; line-height: 2rem; }
+  .shared .shared-note { font-size: 1.125rem; line-height: 1.75rem; }
   .shared-actions { margin-top: 64px; }
   .statement { font-size: 1.875rem; line-height: 2.625rem; }
   .on-demand-image { height: 100%; object-position: 50% 42%; }
@@ -600,6 +606,17 @@ legend { padding: 0; font: 400 1.5rem/2rem var(--serif); }
   .footer-legal ul { display: contents; }
   .footer-tagline { white-space: nowrap; }
 }
+
+.footer-logo { position: relative; display: grid; place-items: center; padding: 0; border: 0; border-radius: 4px; background: none; color: inherit; cursor: pointer; }
+.footer-logo.is-seal { width: 200px; height: 200px; border-radius: 50%; }
+.footer .is-seal .brand { font-size: 1.1875rem; }
+.footer .is-seal .brand-house { width: 126px; }
+.footer .is-seal .brand-block { width: 148px; }
+.seal-ring { position: absolute; inset: 0; width: 100%; height: 100%; fill: none; stroke: var(--gold); transform: rotate(-90deg); }
+.seal-ring circle { stroke-dasharray: 1.05; animation: seal-draw var(--slow) var(--ease) both; }
+.footer-logo-mark { display: block; animation: seal-fade var(--slow) var(--ease) both; }
+@keyframes seal-draw { from { stroke-dashoffset: 1.05; } to { stroke-dashoffset: 0; } }
+@keyframes seal-fade { from { opacity: 0; } }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }

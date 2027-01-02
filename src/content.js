@@ -32,16 +32,15 @@ export const navigation = [
 
 export const heroPhotos = [
   { id: 'residence', photo: 'photo-1728721529009-bfaab6fcc8e6', focus: '50% 58%', focusNarrow: '62% 50%' },
-  { id: 'stone', photo: 'photo-1757359056339-22968344cce6', focus: '50% 45%', focusNarrow: '58% 50%' },
-  { id: 'terrace', photo: 'photo-1728722104881-773da8f4b7ea', focus: '50% 45%', focusNarrow: '72% 50%' },
-  { id: 'corner', photo: 'photo-1728721934633-b4195a825581', focus: '50% 50%', focusNarrow: '68% 50%' },
+  { id: 'garden', photo: 'photo-1600585154340-be6161a56a0c', focus: '50% 60%', focusNarrow: '66% 50%' },
+  { id: 'facade', photo: 'photo-1600585154526-990dced4db0d', focus: '50% 62%', focusNarrow: '42% 50%' },
 ]
 
 export const services = [
   { id: 'systems', photo: 'photo-1606402340339-b8abb706bb3a', name: 'Sistemas y redes', items: ['electricidad', 'gasfitería', 'climatización', 'cámaras CCTV', 'control de acceso', 'ascensores'] },
   { id: 'building', photo: 'photo-1738817628138-b794ed944ed5', name: 'Construcción y acabados', items: ['albañilería', 'carpintería', 'mueblería', 'pintura'] },
-  { id: 'exterior', photo: 'photo-1707189856923-46dd41ea2bdc', crop: 'focalpoint&fp-x=0.5&fp-y=0.72&fp-z=1.35', name: 'Mantenimiento externo', items: ['jardinería', 'riego automático', 'piscina'] },
-  { id: 'care', photo: 'photo-1631510390389-c1e4fb20ff31', name: 'Soporte y cuidado', items: ['limpieza', 'cerrajería', 'control de plagas', 'fletes y mudanzas'] },
+  { id: 'exterior', photo: 'photo-1582268611958-ebfd161ef9cf', name: 'Mantenimiento externo', items: ['jardinería', 'riego automático', 'piscina'] },
+  { id: 'care', photo: 'photo-1754613389131-ea9b5f234cda', name: 'Soporte y cuidado', items: ['limpieza', 'cerrajería', 'control de plagas', 'fletes y mudanzas'] },
   { id: 'projects', photo: 'photo-1505798577917-a65157d3320a', name: 'Proyectos especiales', items: ['obras menores', 'reparaciones generales'] },
 ]
 
@@ -56,12 +55,12 @@ export const planNotes = [
 ]
 
 export const sharedFeatures = [
-  { id: 'report', name: 'Informe de estado y necesidades detectadas', text: 'Al inicio, realizamos un levantamiento de toda la infraestructura operativa de la propiedad.' },
-  { id: 'plan', name: 'Plan anual de mantenimiento preventivo', text: 'Definimos el plan de su propiedad y gestionamos su ejecución, previa aprobación suya.' },
-  { id: 'inspection', name: 'Inspección técnica mensual', text: 'Una visita al mes para verificar que toda la infraestructura funcione correctamente.' },
-  { id: 'repairs', name: 'Reparaciones menores', text: 'Resolvemos las que se detecten en cada inspección. Incluye la mano de obra, no los materiales.', note: 'Trabajos de menos de una hora: cambio de enchufes, interruptores y focos, limpieza de sifones y desagües, ajuste de bisagras, entre otros.' },
-  { id: 'coordination', name: 'Coordinación y gestión de trabajos', text: 'Gestionamos de inicio a fin los trabajos del plan de mantenimiento y los que usted solicite.' },
-  { id: 'emergencies', name: 'Atención de emergencias', text: 'Somos la primera visita, con un tiempo máximo de respuesta de 2 horas. Evaluamos la situación y coordinamos los trabajos.' },
+  { id: 'report', name: 'Informe de estado de la propiedad', text: 'Al inicio, revisamos todas las instalaciones y le entregamos un informe con su estado y las necesidades detectadas.' },
+  { id: 'plan', name: 'Plan anual de mantenimiento preventivo', text: 'Luego, definimos los trabajos preventivos del año y se los presentamos para su aprobación.' },
+  { id: 'inspection', name: 'Inspección técnica mensual', text: 'Visitamos la propiedad una vez al mes para verificar que todo funcione correctamente.', highlight: 'una vez al mes' },
+  { id: 'repairs', name: 'Reparaciones menores', text: 'Resolvemos las que detectamos en cada inspección. La mano de obra está incluida; los materiales se cobran aparte.', highlight: 'La mano de obra está incluida', note: 'Son trabajos de menos de una hora: cambio de enchufes, interruptores y focos, limpieza de sifones y desagües, ajuste de bisagras, entre otros.' },
+  { id: 'coordination', name: 'Coordinación de trabajos', text: 'Coordinamos de inicio a fin los trabajos del plan de mantenimiento y los que usted solicite.' },
+  { id: 'emergencies', name: 'Atención de emergencias', text: 'Hacemos la primera visita, evaluamos lo ocurrido y coordinamos los trabajos. Tiempo máximo de respuesta: 2 horas.', highlight: 'Tiempo máximo de respuesta: 2 horas.' },
 ]
 
 export const values = [
@@ -80,5 +79,5 @@ export const clientTypes = [
 export const contactTopics = {
   ejecutiva: { topic: 'la Membresía Ejecutiva', message: 'Quisiera solicitar la Membresía Ejecutiva.' },
   patrimonial: { topic: 'la Membresía Patrimonial', message: 'Quisiera solicitar la Membresía Patrimonial.' },
-  trabajo: { topic: 'un trabajo puntual', message: 'Quisiera cotizar un trabajo puntual.' },
+  trabajo: { topic: 'un trabajo en mi propiedad', message: 'Quisiera cotizar un trabajo en mi propiedad.' },
 }

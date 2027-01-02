@@ -81,7 +81,9 @@ export default function Contact() {
   }, [shown.type])
 
   useEffect(() => {
-    if (sent) doneRef.current?.focus()
+    if (!sent) return
+    doneRef.current?.focus({ preventScroll: true })
+    doneRef.current?.scrollIntoView({ block: 'start' })
   }, [sent])
 
   const update = (event) => {

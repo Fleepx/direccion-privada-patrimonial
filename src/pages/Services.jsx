@@ -18,7 +18,7 @@ export default function Services() {
         <ServiceExplorer />
       </section>
 
-      <ConsultBanner title="¿Busca algo que no está en la lista?" text="Atendemos trabajos de cualquier índole que requiera su vivienda." label="Hacer una consulta" reason="trabajo" />
+      <ConsultBanner title="¿Busca algo que no está en la lista?" text="Consúltenos también por trabajos pequeños." label="Hacer una consulta" reason="trabajo" />
     </>
   )
 }

@@ -1,3 +1,4 @@
+import ConsultBanner from '../components/ConsultBanner.jsx'
 import PageHero from '../components/PageHero.jsx'
 import Reveal from '../components/Reveal.jsx'
 import { founder, values } from '../content.js'
@@ -6,10 +7,10 @@ import { photos, photoSources } from '../photos.js'
 export default function About() {
   return (
     <>
-      <PageHero title="La confianza es el principio de todo" photo={photos.about} focus="50% 62%" />
+      <PageHero title="La confianza es el principio de todo" photo={photos.about} focus="50% 42%" />
 
       <section className="purpose">
-        <img className="purpose-image" {...photoSources(photos.hall, [640, 960, 1440, 1920])} sizes="(min-width: 1000px) 75vw, 130vw" alt="Hall de una casa con jardín interior y escalera iluminada" />
+        <img className="purpose-image" {...photoSources(photos.hall, [640, 960, 1440, 1920])} sizes="(min-width: 1000px) 75vw, 130vw" alt="Sala de estar con ventanales de madera hacia el jardín" />
         <div className="wrap purpose-content">
           <Reveal className="purpose-body">
             <p className="purpose-line">
@@ -68,6 +69,8 @@ export default function About() {
           </Reveal>
         </div>
       </section>
+
+      <ConsultBanner title="¿Cómo podemos ayudarle?" text="Cuéntenos qué necesita su propiedad." label="Contáctenos" />
     </>
   )
 }

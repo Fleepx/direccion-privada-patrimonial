@@ -35,7 +35,7 @@ La maqueta pide a los buscadores no mostrarla en sus resultados, pero cualquiera
 ### 2. Servicios
 
 - [x] Categorías: quedan cinco, sin Asesoría.
-- [x] Comunas: membresías en Las Condes, Vitacura, Lo Barnechea, La Reina y Colina/Chicureo. Trabajos puntuales en cualquier comuna de Santiago.
+- [x] Comunas: membresías en Las Condes, Vitacura, Lo Barnechea, La Reina y Colina/Chicureo. Trabajos sin membresía en cualquier comuna de Santiago.
 - [ ] ¿Quieres mencionar también departamentos y segundas residencias? Hoy el sitio no los nombra.
 
 ### 3. Textos

@@ -1,5 +1,5 @@
 import { Link } from 'react-router-dom'
-import Brand from './Brand.jsx'
+import FooterLogo from './FooterLogo.jsx'
 import WhatsAppLink from './WhatsAppLink.jsx'
 import { company, phoneLink } from '../content.js'
 import { useLogo } from '../logoVariant.js'
@@ -10,7 +10,7 @@ export default function Footer() {
     <footer className={`footer footer-${logo}`}>
       <div className="wrap footer-main">
         <div className="footer-brand">
-          <Brand sizes="(min-width: 640px) 280px, 264px" />
+          <FooterLogo />
           <p className="footer-tagline">{'Administración y\u00a0cuidado de\u00a0propiedades'}</p>
         </div>
         <address>

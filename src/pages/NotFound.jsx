@@ -5,7 +5,7 @@ import { photos } from '../photos.js'
 
 export default function NotFound() {
   return (
-    <PageHero title="No encontramos esta página" photo={photos.notFound} focus="50% 70%" tall>
+    <PageHero title="No encontramos esta página" photo={photos.notFound} focus="50% 42%" tall>
       <Link to="/" viewTransition className="button button-gold">Volver al inicio<ArrowRight size={20} aria-hidden="true" /></Link>
     </PageHero>
   )
